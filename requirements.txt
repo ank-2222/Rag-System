@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+google-genai
+python-dotenv
+chromadb
+pymupdf4llm
+camelot-py[cv]
+langchain
+langchain-google-genai
+langgraph
+redis
+streamlit
+requests

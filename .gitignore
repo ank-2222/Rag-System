@@ -1,0 +1,18 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+.log
